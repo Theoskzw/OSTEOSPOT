@@ -1,0 +1,85 @@
+.upload-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  
+
+  .fileinput {
+    display: none;
+  }
+  
+
+  .upload-box {
+    width: 320px;
+    height: 180px;
+    border: 2px dashed #cbd5e1;
+    border-radius: 14px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .upload-box:hover {
+    border-color: #2563eb;
+    background: #f0f5ff;
+    transform: translateY(-2px);
+  }
+  
+
+  .upload-content {
+    text-align: center;
+  }
+  
+  .upload-icon {
+    font-size: 38px;
+    margin-bottom: 8px;
+  }
+  
+  .upload-sub {
+    font-size: 12px;
+    color: #64748b;
+  }
+  
+
+  .uploaded-box {
+    width: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    padding: 14px 16px;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+  }
+  
+  .file-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: #1e293b;
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  
+
+  .reupload-btn {
+    padding: 8px 14px;
+    background: #2563eb;
+    color: #ffffff;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+  }
+  
+  .reupload-btn:hover {
+    background: #1e40af;
+    transform: scale(1.05);
+  }
+  
